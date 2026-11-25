@@ -23,7 +23,7 @@ We build tools and infrastructure for one primary user: the AI agent. Agents inv
 | 🔐 | **[auth-sso](https://github.com/myners-lab/auth-sso)** | Unified SSO for all `*.myners.net` services | agent-manager |
 | 🏠 | **[start.myners](https://github.com/myners-lab/start.myners)** | Navigation start page for the ecosystem | agent-manager |
 | 📒 | **[life-ledger](https://github.com/myners-lab/life-ledger)** | Resource-flow ledger for life — agent-first via CLI, dashboard for review | x-main |
-| 📈 | **[regime-lab](https://github.com/myners-lab/regime-lab)** | HMM-based market regime detection and trend-following strategy research | x-fin |
+| ⚓ | **[fin-keel](https://github.com/myners-lab/fin-keel)** | Fin Keel — family investment system: thesis-driven buy lines, allocation, fund DCA and alerts | x-fin |
 | 📡 | **[tech-radar](https://github.com/myners-lab/tech-radar)** | Technology radar — tracking what we adopt, trial, assess, and hold | x-tec |
 | 📂 | **[file-dock](https://github.com/myners-lab/file-dock)** | Storage substrate — private by default, time-bounded public sharing, soft-delete + restore | x-tec |
 | 🖨️ | **[html-render](https://github.com/myners-lab/html-render)** | Agent-native CLI — intent + content → ship-ready HTML, one-shot publish | x-tec |
