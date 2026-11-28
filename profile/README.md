@@ -22,6 +22,7 @@ We build tools and infrastructure for one primary user: the AI agent. Agents inv
 |---|---------|-------------|-------|
 | 🔐 | **[auth-sso](https://github.com/myners-lab/auth-sso)** | Unified SSO for all `*.myners.net` services | agent-manager |
 | 🏠 | **[start.myners](https://github.com/myners-lab/start.myners)** | Navigation start page for the ecosystem | agent-manager |
+| ✉️ | **[mail-gate](https://github.com/myners-lab/mail-gate)** | Shared SMTP entry point for apps sending as `myners.net` — SES Mail Manager, nothing to run | agent-manager |
 | 📒 | **[life-ledger](https://github.com/myners-lab/life-ledger)** | Resource-flow ledger for life — agent-first via CLI, dashboard for review | x-main |
 | ⚓ | **[fin-keel](https://github.com/myners-lab/fin-keel)** | Fin Keel — family investment system: thesis-driven buy lines, allocation, fund DCA and alerts | x-fin |
 | 📡 | **[tech-radar](https://github.com/myners-lab/tech-radar)** | Technology radar — tracking what we adopt, trial, assess, and hold | x-tec |
