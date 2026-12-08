@@ -30,14 +30,16 @@ We build tools and infrastructure for one primary user: the AI agent. Agents inv
 | 🖨️ | **[html-render](https://github.com/myners-lab/html-render)** | Agent-native CLI — intent + content → ship-ready HTML, one-shot publish | x-tec |
 | 🎨 | **[image-forge](https://github.com/myners-lab/image-forge)** | Agent-native image generation + editing CLI over Bedrock (generate, inpaint, outpaint, remove-bg); formerly image-studio | x-tec |
 | 🎬 | **[render-forge](https://github.com/myners-lab/render-forge)** | `mrender` — render an HTML/CSS/SVG/WebGL scene to MP4 on a cloud GPU, one job per scene | x-tec |
-| 🔌 | **[acp-bridge](https://github.com/myners-lab/acp-bridge)** | `macp` — resident CLI driving coding agents (Kiro, Claude Code) over ACP with persistent multi-turn sessions | x-tec |
+| 🔌 | **[acp-bridge](https://github.com/myners-lab/acp-bridge)** | `macp` — resident CLI driving coding agents (Kiro, Claude Code) over ACP with persistent multi-turn sessions | agent-manager |
 | 🎙️ | **[voxduo](https://github.com/myners-lab/voxduo)** | Bidirectional voice CLI — speak (TTS, voice cloning) and transcribe (files, live streaming), self-hosted engine with an Amazon fallback | agent-manager |
+| 🧠 | **[hindsight-hermes](https://github.com/myners-lab/hindsight-hermes)** | Hindsight long-term memory plugin for Hermes Agent — myners-lab fork | agent-manager |
 | 📚 | **[skill-library](https://github.com/myners-lab/skill-library)** | Version control for the agent family's self-authored skills — cross-aspect and aspect-private; any aspect contributes | x-tec (repo) |
 | 🎒 | **[mario-learning-app](https://github.com/myners-lab/mario-learning-app)** | Learning app for kids — a guided trail and a textbook-aligned question bank for math, Chinese and English, with rewards. React + Vite PWA | x-edu |
 | 🏆 | **[learning-bonus](https://github.com/myners-lab/learning-bonus)** | 乐学奖金 — 记录孩子学习成就和奖金发放。Serverless web app | x-edu |
 | 🗣️ | **[speak-up](https://github.com/myners-lab/speak-up)** | 开口说 — structured English speaking practice with a real-time voice tutor, synced to each learner's tutor-class unit, plus topic-led free talk | x-edu |
 | 🍲 | **[moria-kitchen](https://github.com/myners-lab/moria-kitchen)** | Household meal-planning PWA set in a miniature 3D kitchen whose objects are the controls | l-main |
 | 📱 | **[myners-pocket](https://github.com/myners-lab/myners-pocket)** | Android capture client and Hermes channel plugin — phone evidence and chat for Myners | x-tec |
+| 🔆 | **[myners-terminal](https://github.com/myners-lab/myners-terminal)** | Desktop voice terminal for Myners (栖光 / Qiguang) — 3D-printed enclosure CAD and firmware | x-tec |
 
 ---
 
