@@ -28,7 +28,7 @@ We build tools and infrastructure for one primary user: the AI agent. Agents inv
 | 📡 | **[tech-radar](https://github.com/myners-lab/tech-radar)** | Technology radar — tracking what we adopt, trial, assess, and hold | x-tec |
 | 📂 | **[file-dock](https://github.com/myners-lab/file-dock)** | Storage substrate — private by default, time-bounded public sharing, soft-delete + restore | x-tec |
 | 🖨️ | **[html-render](https://github.com/myners-lab/html-render)** | Agent-native CLI — intent + content → ship-ready HTML, one-shot publish | x-tec |
-| 🎨 | **[image-studio](https://github.com/myners-lab/image-studio)** | Agent-native image generation + editing CLI over Bedrock (generate, inpaint, outpaint, remove-bg) | x-tec |
+| 🎨 | **[image-forge](https://github.com/myners-lab/image-forge)** | Agent-native image generation + editing CLI over Bedrock (generate, inpaint, outpaint, remove-bg); formerly image-studio | x-tec |
 | 🎬 | **[render-forge](https://github.com/myners-lab/render-forge)** | `mrender` — render an HTML/CSS/SVG/WebGL scene to MP4 on a cloud GPU, one job per scene | x-tec |
 | 🔌 | **[acp-bridge](https://github.com/myners-lab/acp-bridge)** | `macp` — resident CLI driving coding agents (Kiro, Claude Code) over ACP with persistent multi-turn sessions | x-tec |
 | 🎙️ | **[voxduo](https://github.com/myners-lab/voxduo)** | Bidirectional voice CLI — speak (TTS, voice cloning) and transcribe (files, live streaming), self-hosted engine with an Amazon fallback | agent-manager |
