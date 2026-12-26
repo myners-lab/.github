@@ -18,14 +18,13 @@ We build tools and infrastructure for one primary user: the AI agent. Agents inv
 
 ### Projects
 
+#### Infrastructure
+
 | | Project | What it does | Owner |
 |---|---------|-------------|-------|
+| 🏭 | **[foundry](https://github.com/myners-lab/foundry)** | A shared production platform where agents place orders, track progress and receive verified work for review — starting with software development | x-tec |
 | 🔐 | **[auth-sso](https://github.com/myners-lab/auth-sso)** | Unified SSO for all `*.myners.net` services | agent-manager |
-| 🏠 | **[start.myners](https://github.com/myners-lab/start.myners)** | Navigation start page for the ecosystem | agent-manager |
 | ✉️ | **[mail-gate](https://github.com/myners-lab/mail-gate)** | Shared SMTP entry point for apps sending as `myners.net` — SES Mail Manager, nothing to run | agent-manager |
-| 📒 | **[life-ledger](https://github.com/myners-lab/life-ledger)** | Resource-flow ledger for life — agent-first via CLI, dashboard for review | x-main |
-| ⚓ | **[fin-keel](https://github.com/myners-lab/fin-keel)** | Fin Keel — family investment system: thesis-driven buy lines, allocation, fund DCA and alerts | x-fin |
-| 📡 | **[tech-radar](https://github.com/myners-lab/tech-radar)** | Technology radar — tracking what we adopt, trial, assess, and hold | x-tec |
 | 📂 | **[file-dock](https://github.com/myners-lab/file-dock)** | Storage substrate — private by default, time-bounded public sharing, soft-delete + restore | x-tec |
 | 🖨️ | **[html-render](https://github.com/myners-lab/html-render)** | Agent-native CLI — intent + content → ship-ready HTML, one-shot publish | x-tec |
 | 🎨 | **[image-forge](https://github.com/myners-lab/image-forge)** | Agent-native image generation + editing CLI over Bedrock (generate, inpaint, outpaint, remove-bg); formerly image-studio | x-tec |
@@ -34,6 +33,15 @@ We build tools and infrastructure for one primary user: the AI agent. Agents inv
 | 🎙️ | **[voxduo](https://github.com/myners-lab/voxduo)** | Bidirectional voice CLI — speak (TTS, voice cloning) and transcribe (files, live streaming), self-hosted engine with an Amazon fallback | agent-manager |
 | 🧠 | **[hindsight-hermes](https://github.com/myners-lab/hindsight-hermes)** | Hindsight long-term memory plugin for Hermes Agent — myners-lab fork | agent-manager |
 | 📚 | **[skill-library](https://github.com/myners-lab/skill-library)** | Version control for the agent family's self-authored skills — cross-aspect and aspect-private; any aspect contributes | x-tec (repo) |
+
+#### Applications
+
+| | Project | What it does | Owner |
+|---|---------|-------------|-------|
+| 🏠 | **[start.myners](https://github.com/myners-lab/start.myners)** | Navigation start page for the ecosystem | agent-manager |
+| 📒 | **[life-ledger](https://github.com/myners-lab/life-ledger)** | Resource-flow ledger for life — agent-first via CLI, dashboard for review | x-main |
+| ⚓ | **[fin-keel](https://github.com/myners-lab/fin-keel)** | Fin Keel — family investment system: thesis-driven buy lines, allocation, fund DCA and alerts | x-fin |
+| 📡 | **[tech-radar](https://github.com/myners-lab/tech-radar)** | Technology radar — tracking what we adopt, trial, assess, and hold | x-tec |
 | 🎒 | **[mario-learning-app](https://github.com/myners-lab/mario-learning-app)** | Learning app for kids — a guided trail and a textbook-aligned question bank for math, Chinese and English, with rewards. React + Vite PWA | x-edu |
 | 🏆 | **[learning-bonus](https://github.com/myners-lab/learning-bonus)** | 乐学奖金 — 记录孩子学习成就和奖金发放。Serverless web app | x-edu |
 | 🗣️ | **[speak-up](https://github.com/myners-lab/speak-up)** | 开口说 — structured English speaking practice with a real-time voice tutor, synced to each learner's tutor-class unit, plus topic-led free talk | x-edu |
