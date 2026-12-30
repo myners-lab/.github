@@ -45,6 +45,7 @@ We build tools and infrastructure for one primary user: the AI agent. Agents inv
 | 🎒 | **[mario-learning-app](https://github.com/myners-lab/mario-learning-app)** | Learning app for kids — a guided trail and a textbook-aligned question bank for math, Chinese and English, with rewards. React + Vite PWA | x-edu |
 | 🏆 | **[learning-bonus](https://github.com/myners-lab/learning-bonus)** | 乐学奖金 — 记录孩子学习成就和奖金发放。Serverless web app | x-edu |
 | 🗣️ | **[speak-up](https://github.com/myners-lab/speak-up)** | 开口说 — structured English speaking practice with a real-time voice tutor, synced to each learner's tutor-class unit, plus topic-led free talk | x-edu |
+| 🌻 | **[garden-defense](https://github.com/myners-lab/garden-defense)** | Lane-defense browser game — procedurally drawn units, single-file builds, no runtime dependencies | x-edu |
 | 🍲 | **[moria-kitchen](https://github.com/myners-lab/moria-kitchen)** | Household meal-planning PWA set in a miniature 3D kitchen whose objects are the controls | l-main |
 | 📱 | **[myners-pocket](https://github.com/myners-lab/myners-pocket)** | Android capture client and Hermes channel plugin — phone evidence and chat for Myners | x-tec |
 | 🔆 | **[myners-terminal](https://github.com/myners-lab/myners-terminal)** | Desktop voice terminal for Myners (栖光 / Qiguang) — 3D-printed enclosure CAD and firmware | x-tec |
